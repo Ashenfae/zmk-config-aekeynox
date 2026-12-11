@@ -1,6 +1,6 @@
 #define ODK_LAYER        EXTRA_LAYERS_START_INDEX
 #define ODK_SHIFT_LAYER (EXTRA_LAYERS_START_INDEX + 1)
-#define SA(key) RS(RA(key))
+
 
 // Override the standard base layer to replace SQT with a positional dead key.
 &base_layer {
@@ -57,9 +57,9 @@
     one_dead_key_shift {
       display-name = "1dkShift";
       bindings = <SELENIUM_KEYMAP_BINDINGS(
-        SC_AO   ,  SC_ACIR &trans    SC_OCIR S_LPAR  &trans   ,  &trans   S_RPAR  SC_ETH   SC_ICIR SC_UCIR ,  &trans ,
-        C_ASH   ,  SC_AE   SC_SZ     SC_OE   SC_NTLD &trans   ,  &trans   S_UNDER SC_THRN  SC_IDIA SC_UGRV ,  &trans ,
-        &trans  ,  &trans  &kp RBKT  C_NBHYP C_LQT   &trans   ,  C_ELLIP  S_LQT   SA(NUBS) &trans  &trans  ,  &trans ,
+        SC_AO   ,  SC_ACIR &trans    SC_OCIR S_LPAR  &trans   ,  &trans   S_RPAR  SC_ETH       SC_ICIR SC_UCIR ,  &trans ,
+        C_ASH   ,  SC_AE   SC_SZ     SC_OE   SC_NTLD &trans   ,  &trans   S_UNDER SC_THRN      SC_IDIA SC_UGRV ,  &trans ,
+        &trans  ,  &trans  &kp RBKT  C_NBHYP C_LQT   &trans   ,  C_ELLIP  S_LQT   RA(LS(NUBS)) &trans  &trans  ,  &trans ,
                                  &trans , &trans , &excl TAB  ,  &excl ENTER , &excl SPACE , S_EXCL
       )>;
     };
