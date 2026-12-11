@@ -79,6 +79,10 @@
   #include "aliases/ergol.h"
 #elifdef KB_LAYOUT_QWERTY_LAFAYETTE
   #include "aliases/qwerty_lafayette.h"
+#elifdef KB_LAYOUT_ERGOFLAN
+  #define KEYPAD_NUMBERS
+  #define NAVROW_NAVIGATION
+  #include "aliases/ergoflan.h"
 
 // US QWERTY (+ programmers' variants)
 #elifdef KB_LAYOUT_QWERTY_INTL
@@ -111,6 +115,18 @@
   #define S_N9  &kp LS(N9)
   #define CAPS_WORD_NUMBERS \
     LS(N1) LS(N2) LS(N3) LS(N4) LS(N5) LS(N6) LS(N7) LS(N8) LS(N9) LS(N0)
+  #elifdef KEYPAD_NUMBERS
+    #define S_N0  &kp KP_N0
+    #define S_N1  &kp KP_N1
+    #define S_N2  &kp KP_N2
+    #define S_N3  &kp KP_N3
+    #define S_N4  &kp KP_N4
+    #define S_N5  &kp KP_N5
+    #define S_N6  &kp KP_N6
+    #define S_N7  &kp KP_N7
+    #define S_N8  &kp KP_N8
+    #define S_N9  &kp KP_N9
+    #define CAPS_WORD_NUMBERS N3 LS(N3) RA(N3)
 #else
   #ifdef KB_LAYOUT_QWERTZ_HU
     #define S_N0  &kp GRAVE
