@@ -51,7 +51,9 @@
         C_ASH   ,  C_AE    C_SZ      C_OE    C_NTLD  &trans   ,  &trans   S_UNDER C_THRN   C_IDIA  C_UGRV  ,  &trans ,
         &trans  ,  &trans  &kp RBKT  C_NBHYP C_LQT   &trans   ,  C_ELLIP  S_LQT   RA(NUBS) &trans  &trans  ,  &trans ,
                  &EZ_SL(SYMBOLS_LAYER) , &trans , &comma TAB  ,  &comma ENTER , &comma SPACE, S_COMMA
+      )>;
     };
+    
     one_dead_key_shift {
       display-name = "1dkShift";
       bindings = <SELENIUM_KEYMAP_BINDINGS(
