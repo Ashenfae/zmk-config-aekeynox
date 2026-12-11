@@ -5,9 +5,9 @@
 // Override the standard base layer to replace SQT with a positional dead key.
 &base_layer {
   bindings = <SELENIUM_KEYMAP_BINDINGS(
-    &kp LTOP    ,  &kp Q &kp W &kp E   &kp R &kp T  ,  &kp Y  &kp U  &kp I     &kp O   &kp P     ,  &kp RTOP   ,
-    &kp LHOME   ,  &H4 A &H3 S &H2 D   &H1 F &kp G  ,  &kp H  &H1 J  &H2 K     &H3 L   &H4 SEMI  ,  &kp RHOME  ,
-    &kp LBOT    ,  &kp Z &qu   &hyphen &kp V &kp B  ,  &kp N  &kp M  &kp COMMA &odk    &kp FSLH  ,  &kp RBOT ,
+    &kp LTOP    ,  &kp Q &kp W &kp E &kp R &kp T  ,  &kp Y  &kp U  &kp I     &kp O   &kp P     ,  &kp RTOP   ,
+    &kp LHOME   ,  &H4 A &H3 S &H2 D &H1 F &kp G  ,  &kp H  &H1 J  &H2 K     &H3 L   &H4 SEMI  ,  &dead_key  ,
+    &kp LSHIFT  ,  &kp Z &kp X &kp C &kp V &kp B  ,  &kp N  &kp M  &kp COMMA &kp DOT &kp FSLH  ,  &kp RSHIFT ,
         LTHUMB_TUCK , LTHUMB_HOME , LTHUMB_REACH  ,  RTHUMB_REACH , RTHUMB_HOME , RTHUMB_TUCK
   )>;
 };
@@ -50,7 +50,7 @@
         C_AO    ,  C_ACIR  &trans    C_OCIR  S_LPAR  &trans   ,  &trans   S_RPAR  C_ETH    C_ICIR  C_UCIR  ,  &trans ,
         C_ASH   ,  C_AE    C_SZ      C_OE    C_NTLD  &trans   ,  &trans   S_UNDER C_THRN   C_IDIA  C_UGRV  ,  &trans ,
         &trans  ,  &trans  &kp RBKT  C_NBHYP C_LQT   &trans   ,  C_ELLIP  S_LQT   RA(NUBS) &trans  &trans  ,  &trans ,
-                 &EZ_SL(SYMBOLS_LAYER) , &trans , &comma TAB  ,  &comma ENTER , &comma SPACE, S_COMMA
+               &EZ_SL(ODK_SHIFT_LAYER) , &trans , &comma TAB  ,  &comma ENTER , &comma SPACE, S_COMMA
       )>;
     };
     
