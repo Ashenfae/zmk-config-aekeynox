@@ -126,7 +126,7 @@
     #define S_N7  &kp KP_N7
     #define S_N8  &kp KP_N8
     #define S_N9  &kp KP_N9
-    #define CAPS_WORD_NUMBERS N3 LS(N3) RA(N3)
+    #define CAPS_WORD_NUMBERS N3 
 #else
   #ifdef KB_LAYOUT_QWERTZ_HU
     #define S_N0  &kp GRAVE
