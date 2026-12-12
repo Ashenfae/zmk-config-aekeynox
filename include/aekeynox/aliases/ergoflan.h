@@ -63,8 +63,8 @@
 // extra
 #define S_COMMA  &kp DOT
 #define S_DOT    &kp N
-#define S_MONEY  LS(SPACE) LS(GRAVE)
-#define S_DEGRE  LS(SPACE) LS(RA(EQUAL)
+#define S_MONEY  &digraph LS(SPACE) LS(GRAVE)
+#define S_DEGRE  &digraph LS(SPACE) LS(RA(EQUAL)
 #define S_HYPHEN &kp N3
 #define S_MDOT   &kp LS(C)
 #define C_ELLIP  &kp SA(N)
