@@ -115,8 +115,8 @@
  */
 
 #define CAPS_WORD_SHIFT_LIST \
-    Q  W  E  R  T    Y  U  I     P \
-    A  S  D  F  G    H  J  K  L  SEMI \
-    Z  X     V  B       M  COMMA       FSLH
+    BSLH  Q  W  E  R  T    Y  U  I         P     LBKT    \
+    NUBS  A  S  D  F  G    H  J  K      L  SEMI  SQT     \
+    RBKT  Z  X     V  B       M  COMMA     FSLH  RA(NUBS)
 
 #define CAPS_WORD_CONTINUE_LIST O C
