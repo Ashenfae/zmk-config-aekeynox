@@ -15,6 +15,8 @@
 #define X_SAVE  &kp CMD(S)
 #define X_ALL   &kp CMD(A)
 
+#define SA(key) LS(RA(key))
+
 /**
  * Arsenik Symbols:
  *   ^<>$% @&*'`
@@ -23,40 +25,40 @@
  */
 
 // first row
-#define S_CARET &kp CARET
-#define S_LT    &kp NUBS
-#define S_GT    &kp PIPE2
-#define S_DLLR  &kp DLLR
-#define S_PRCNT &kp PRCNT
-#define S_AT    &kp RPAR
-#define S_AMPS  &kp AMPS
-#define S_STAR  &kp STAR
-#define S_SQT   &kp SQT
-#define S_GRAVE &kp GRAVE
+#define S_CARET &kp RA(N6)
+#define S_LT    &kp RA(N4)
+#define S_GT    &kp RA(N7)
+#define S_DLLR  &kp GRAVE
+#define S_PRCNT &kp EQUAL
+#define S_AT    &kp N6
+#define S_AMPS  &kp RA(R)
+#define S_STAR  &kp KP_MULTIPLY
+#define S_SQT   &kp RA(C)
+#define S_GRAVE &digraph RA(Z) SPACE
 
 // second row
-#define S_LBRC  &kp LBRC
-#define S_LPAR  &kp RA(S)
-#define S_RPAR  &kp RA(D)
-#define S_RBRC  &kp RBRC
-#define S_EQUAL &kp EQUAL
-#define S_BSLH  &kp BSLH
-#define S_PLUS  &kp PLUS
-#define S_MINUS &kp C
-#define S_FSLH  &kp MINUS
-#define S_DQT   &kp DQT
+#define S_LBRC  &kp SA(N4)
+#define S_LPAR  &kp N4
+#define S_RPAR  &kp N7
+#define S_RBRC  &kp SA(N7)
+#define S_EQUAL &kp MINUS
+#define S_BSLH  &kp RA(Y)
+#define S_PLUS  &kp KP_PLUS
+#define S_MINUS &kp KP_MINUS
+#define S_FSLH  &kp KP_DIVIDE
+#define S_DQT   &kp N1
 
 // third row
-#define S_TILDE &kp TILDE
-#define S_LBKT  &kp LBKT
-#define S_RBKT  &kp RBKT
-#define S_UNDER &kp UNDER
-#define S_HASH  &kp LPAR
-#define S_PIPE  &kp PIPE
-#define S_EXCL  &kp RS(O)
-#define S_SEMI  &kp LS(DOT)
-#define S_COLON &kp LS(N)
-#define S_QMARK &kp LS(C)
+#define S_TILDE &kp RA(LBKT)
+#define S_LBKT  &kp LS(N4)
+#define S_RBKT  &kp LS(N7)
+#define S_HASH  &kp N5
+#define S_UNDER &kp LS(N3)
+#define S_PIPE  &kp RA(Q)
+#define S_EXCL  &kp LS(DOT)
+#define S_SEMI  &kp LS(N)
+#define S_COLON &kp RA(N)
+#define S_QMARK &kp LS(O)
 
 // extra
 #define S_COMMA &kp DOT
