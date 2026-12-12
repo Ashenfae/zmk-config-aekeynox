@@ -64,6 +64,14 @@
 #define S_COMMA  &kp DOT
 #define S_DOT    &kp N
 #define S_MONEY  &digraph LS(SPACE) LS(GRAVE)
+#define S_DEGRE  &digraph LS(SPACE) SA(EQUAL)
+#define S_HYPHEN &kp N3
+#define S_MDOT   &kp LS(C)
+#define C_ELLIP  &kp SA(N)
+#define C_NBHYP  &kp RA(N3)
+#define C_LQT    &kp N2
+#define C_RQT    &kp N9
+#define C_ASH    &digraph RA(S) RA(A)
 
 /**
  * Caps-Word
