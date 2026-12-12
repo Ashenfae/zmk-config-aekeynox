@@ -49,69 +49,69 @@ include:
     snippet: studio-rpc-usb-uart
     cmake-args: &cmake-args -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_POINTING=y
 
-    # # Totem + XIAO BLE
-  # - board: xiao_ble//zmk
-    # shield: totem_left
-    # artifact-name: totem_left
-    # snippet: studio-rpc-usb-uart
-    # cmake-args: *cmake-args
-  # - board: xiao_ble//zmk
-    # shield: totem_right
-    # artifact-name: totem_right
+    # Totem + XIAO BLE
+  - board: xiao_ble//zmk
+    shield: totem_left
+    artifact-name: totem_left
+    snippet: studio-rpc-usb-uart
+    cmake-args: *cmake-args
+  - board: xiao_ble//zmk
+    shield: totem_right
+    artifact-name: totem_right
 
-    # # Corne + nice!nano v2
-  # - board: nice_nano@2//zmk
-    # shield: corne_left
-    # artifact-name: corne_left
-    # snippet: studio-rpc-usb-uart
-    # cmake-args: *cmake-args
-  # - board: nice_nano@2//zmk
-    # shield: corne_right
-    # artifact-name: corne_right
+    # Corne + nice!nano v2
+  - board: nice_nano@2//zmk
+    shield: corne_left
+    artifact-name: corne_left
+    snippet: studio-rpc-usb-uart
+    cmake-args: *cmake-args
+  - board: nice_nano@2//zmk
+    shield: corne_right
+    artifact-name: corne_right
 
-    # # Sweep + nice!nano v2
-  # - board: nice_nano@2//zmk
-    # shield: cradio_left
-    # artifact-name: sweep_left
-    # snippet: studio-rpc-usb-uart
-    # cmake-args: *cmake-args
-  # - board: nice_nano@2//zmk
-    # shield: cradio_right
-    # artifact-name: sweep_right
+    # Sweep + nice!nano v2
+  - board: nice_nano@2//zmk
+    shield: cradio_left
+    artifact-name: sweep_left
+    snippet: studio-rpc-usb-uart
+    cmake-args: *cmake-args
+  - board: nice_nano@2//zmk
+    shield: cradio_right
+    artifact-name: sweep_right
 
-    # # Lily58 + nice!nano v2
-  # - board: nice_nano@2//zmk
-    # shield: lily58_left
-    # artifact-name: lily58_left
-    # snippet: studio-rpc-usb-uart
-    # cmake-args: *cmake-args
-  # - board: nice_nano@2//zmk
-    # shield: lily58_right
-    # artifact-name: lily58_right
+    # Lily58 + nice!nano v2
+  - board: nice_nano@2//zmk
+    shield: lily58_left
+    artifact-name: lily58_left
+    snippet: studio-rpc-usb-uart
+    cmake-args: *cmake-args
+  - board: nice_nano@2//zmk
+    shield: lily58_right
+    artifact-name: lily58_right
 
-    # # Temper/Chocofi + nice!nano v2
-  # - board: nice_nano@2//zmk
-    # shield: temper_left nice_view_adapter nice_view
-    # artifact-name: temper_left
-    # snippet: studio-rpc-usb-uart
-    # cmake-args: *cmake-args
-  # - board: nice_nano@2//zmk
-    # shield: temper_right nice_view_adapter nice_view
-    # artifact-name: temper_right
+    # Temper/Chocofi + nice!nano v2
+  - board: nice_nano@2//zmk
+    shield: temper_left nice_view_adapter nice_view
+    artifact-name: temper_left
+    snippet: studio-rpc-usb-uart
+    cmake-args: *cmake-args
+  - board: nice_nano@2//zmk
+    shield: temper_right nice_view_adapter nice_view
+    artifact-name: temper_right
 
-  # # Re-gret + XIAO RP2040
-  # - board: xiao_rp2040//zmk
-    # shield: re-gret
-    # artifact-name: re-gret
-    # snippet: studio-rpc-usb-uart
-    # cmake-args: *cmake-args
+  # Re-gret + XIAO RP2040
+  - board: xiao_rp2040//zmk
+    shield: re-gret
+    artifact-name: re-gret
+    snippet: studio-rpc-usb-uart
+    cmake-args: *cmake-args
 
-  # # Hummingbird + XIAO RP2040
-  # - board: xiao_rp2040//zmk
-    # shield: hummingbird
-    # artifact-name: hummingbird
-    # snippet: studio-rpc-usb-uart
-    # cmake-args: *cmake-args
+  # Hummingbird + XIAO RP2040
+  - board: xiao_rp2040//zmk
+    shield: hummingbird
+    artifact-name: hummingbird
+    snippet: studio-rpc-usb-uart
+    cmake-args: *cmake-args
 
   ###
   # Standalone Keyboards (onboard MCU)
