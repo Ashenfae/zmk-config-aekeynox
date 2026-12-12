@@ -5,13 +5,13 @@
  * Action Combos
  */
 
-#define X_UNDO  &kp CMD(Z)
-#define X_CUT   &kp CMD(X)
-#define X_COPY  &kp CMD(W)
+#define X_UNDO  &kp CMD(SQT)
+#define X_CUT   &kp CMD(Q)
+#define X_COPY  &kp CMD(COMMA)
 #define X_PASTE &kp CMD(V)
 #define X_REDO  &kp CMD(P)
 
-#define X_CTL_W &kp LC(T)
+#define X_CTL_W &kp CMD(T)
 #define X_SAVE  &kp CMD(S)
 #define X_ALL   &kp CMD(A)
 
