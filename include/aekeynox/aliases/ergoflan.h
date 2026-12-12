@@ -17,45 +17,6 @@
 #define X_ALL   &kp CMD(A)
 
 
-#define SA(key) RS(RA(key))
- 
-/**
- * Diacritics
- */
- 
-#define DEAD_CIRCUMFLEX C 
-#define DEAD_DIAERESIS  RA(L)
-#define DEAD_TILDE      RA(F)
- 
-#define C_UGRV  &kp RA(SEMI)         // ù
-#define SC_UGRV &kp SA(SEMI)         // Ù
-#define  C_ACIR DI_CIR    A          // â
-#define SC_ACIR DI_CIR LS(A)         // Â
-#define  C_OCIR DI_CIR    C          // ô 
-#define SC_OCIR DI_CIR LS(C)         // Ô
-#define  C_UCIR DI_CIR    SEMI       // û
-#define SC_UCIR DI_CIR LS(SEMI)      // Û 
-#define  C_ADIA DI_DIA    A          // ä
-#define SC_ADIA DI_DIA LS(A)         // Ä
-#define  C_IDIA DI_DIA    L          // ï 
-#define SC_IDIA DI_DIA LS(L)         // Ï
-#define  C_ICIR DI_CIR    L          // î
-#define SC_ICIR DI_CIR LS(L)         // Î
-#define  C_OE   &kp RA(E)            // œ
-#define SC_OE   &kp SA(E)            // œ
-#define  C_AE   &kp RA(A)            // æ
-#define SC_AE   &kp SA(A)            // Æ
-#define  C_SZ &digraph RA(S)    S    // ß
-#define SC_SZ &digraph RA(S) LS(S)   // ẞ
-#define  C_AO   &kp RA(BSLH)         // ꜵ
-#define SC_AO   &kp SA(BSLH)         // Ꜵ
-#define  C_NTLD DI_TLD    F          // ñ
-#define SC_NTLD DI_TLD LS(F)         // Ñ
-#define  C_ETH  &digraph RA(S)    I  // ð
-#define SC_ETH  &digraph RA(S) LS(I) // Ð
-#define  C_THRN &digraph RA(S)    K  // þ
-#define SC_THRP &digraph RA(S) LS(K) // Þ
-
 /**
  * Arsenik Symbols:
  *   ^<>$% @&*'`
@@ -113,8 +74,8 @@
 #define C_ASH    &digraph RA(S) RA(A)
 
 #define CAPS_WORD_SHIFT_LIST \
-    BSLH  Q  W  E  R  T    Y  U  I         P     LBKT    \
-    NUBS  A  S  D  F  G    H  J  K      L  SEMI  SQT     \
-    RBKT  Z  X     V  B       M  COMMA     FSLH  RA(NUBS)
+    Q  W  E  R  T    Y  U  I     P \
+    A  S  D  F  G    H  J  K  L  SEMI \
+    Z  X     V  B       M  COMMA       FSLH
 
-#define CAPS_WORD_CONTINUE_LIST O C 
+#define CAPS_WORD_CONTINUE_LIST O C

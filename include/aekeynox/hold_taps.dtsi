@@ -93,12 +93,12 @@
   #define HRM_LAYER NUM_ROW_LAYER
   #define S34_LAYER NUM_ROW_LAYER
   #define REACH_TAP ESCAPE
-#elif defined NAVROW_NAVIGATION
+/* #elif defined NAVROW_NAVIGATION
   #define NAV_LAYER NAV_NUM_LAYER
   #define NUM_LAYER NAV_NUM_LAYER
   #define HRM_LAYER NUM_ROW_LAYER
   #define S34_LAYER NUM_ROW_LAYER
-  #define REACH_TAP TAB
+  #define REACH_TAP TAB */
 #else
   #define NAV_LAYER NAV_NUM_LAYER
   #define NUM_LAYER NAV_NUM_LAYER
