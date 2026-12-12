@@ -81,7 +81,7 @@
   #include "aliases/qwerty_lafayette.h"
 #elifdef KB_LAYOUT_ERGOFLAN
   #define KEYPAD_NUMBERS
-  #define NAVROW_NAVIGATION
+  #define NUM_NAVROW
   #include "aliases/ergoflan.h"
 
 
