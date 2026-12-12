@@ -79,6 +79,8 @@
   #include "aliases/ergol.h"
 #elifdef KB_LAYOUT_QWERTY_LAFAYETTE
   #include "aliases/qwerty_lafayette.h"
+#elifdef KB_LAYOUT_ERGOFLAN
+  #include "aliases/ergoflan.h"
 
 // US QWERTY (+ programmers' variants)
 #elifdef KB_LAYOUT_QWERTY_INTL

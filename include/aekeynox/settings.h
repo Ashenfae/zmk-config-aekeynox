@@ -37,6 +37,7 @@
 // #define KB_LAYOUT_QWERTZ_HR         // Bosnia, Croatia, Serbia, Slovenia
 // #define KB_LAYOUT_QWERTZ_HU         // Hungary
 // #define KB_LAYOUT_QWERTZ_SK         // Slovakia
+#define KB_LAYOUT_ERGOFLAN
 
 // Some keyboard layouts and shortcuts may vary between Windows / macOS / Linux.
 // Uncomment one of the following lines if the host computer doen't run Windows.
