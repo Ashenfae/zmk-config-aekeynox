@@ -37,7 +37,7 @@
 // #define KB_LAYOUT_QWERTZ_HR         // Bosnia, Croatia, Serbia, Slovenia
 // #define KB_LAYOUT_QWERTZ_HU         // Hungary
 // #define KB_LAYOUT_QWERTZ_SK         // Slovakia
- #define KB_LAYOUT_ERGOFLAN          // France
+// #define KB_LAYOUT_ERGOFLAN          // France
 
 
 // Some keyboard layouts and shortcuts may vary between Windows / macOS / Linux.
@@ -165,7 +165,7 @@
 // Note: you may have to release and rehold the layer to drop modifiers you
 // no longer need.
 
- #define ENABLE_MOD_HOLDS
+// #define ENABLE_MOD_HOLDS
 
 // Uncomment the following line to enable shift as a pinky HRM.
 // Useful for combined shortcuts, but NOT MEANT to type text!
