@@ -84,6 +84,7 @@
   #define NAVROW_NAVIGATION
   #include "aliases/ergoflan.h"
 
+
 // US QWERTY (+ programmers' variants)
 #elifdef KB_LAYOUT_QWERTY_INTL
   #include "aliases/qwerty_intl.h"
@@ -115,8 +116,7 @@
   #define S_N9  &kp LS(N9)
   #define CAPS_WORD_NUMBERS \
     LS(N1) LS(N2) LS(N3) LS(N4) LS(N5) LS(N6) LS(N7) LS(N8) LS(N9) LS(N0)
-#else
-  #ifdef KEYPAD_NUMBERS
+  #elifdef KEYPAD_NUMBERS
     #define S_N0  &kp KP_N0
     #define S_N1  &kp KP_N1
     #define S_N2  &kp KP_N2
