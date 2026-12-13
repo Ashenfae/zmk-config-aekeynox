@@ -1,7 +1,7 @@
 #define ODK_LAYER        EXTRA_LAYERS_START_INDEX
 #define ODK_SHIFT_LAYER (EXTRA_LAYERS_START_INDEX + 1)
 
-#define SA(key) LS(RA(key)
+#define SA(key) LS(RA(key))
 
 // Override the standard base layer to replace SQT with a positional dead key.
 &base_layer {
