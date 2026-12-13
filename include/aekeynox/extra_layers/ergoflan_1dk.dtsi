@@ -28,7 +28,7 @@
       display-name = "1dk";
       bindings = <SELENIUM_KEYMAP_BINDINGS(
         C_AO    ,  C_ACIR  &trans  C_OCIR  S_LPAR  &trans   ,  &trans   S_RPAR  C_ETH   C_ICIR  C_UCIR  ,  &trans ,
-        &trans  ,  &trans  &trans  &trans  &trans  &trans   ,  &trans   &trans  &trans  &trans  &trans  ,  &trans ,
+        C_ASH   ,  C_AE    C_SZ    C_OE    C_NTLD  &trans   ,  &trans   &trans  &trans  &trans  &trans  ,  &trans ,
         &trans  ,  &trans  &trans  &trans  &trans  &trans   ,  &trans   &trans  &trans  &trans  &trans  ,  &trans ,
                                   &trans , &trans , &trans  ,  &trans , &trans, &trans
       )>;
