@@ -184,5 +184,7 @@
     #include "extra_layers/iberican.dtsi"  // default for BR, ES, LATAM, PT
   #elif defined KB_EXTRA_LAYERS_NORDIC
     #include "extra_layers/nordic.dtsi"    // default for DK, NO, SE
+  #elif defined KB_LAYOUT_ERGOFLAN
+    #include "extra_layers/ergoflan_1dk.dtsi"
   #endif
 #endif

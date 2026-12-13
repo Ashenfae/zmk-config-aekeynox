@@ -12,6 +12,14 @@
   #define LHOME DQT    // dead diaeresis
   #define RTOP  GRAVE  // dead grave accent
   #define RHOME SQT    // dead accute accent
+  
+#elifdef KB_LAYOUT_ERGOFLAN
+  #define LTOP  BSLH     // à
+  #define LHOME NUBS     // ê
+  #define LBOT  RBKT     // q
+  #define RTOP  LBKT     // k
+  #define RHOME SQT      // z
+  #define RBOT  RA(NUBS) // ç
 
 // Other QWERTY and QWERTZ variants probably want the following:
 // keep the 6th column on the right, move the 7th column to the left.
