@@ -29,8 +29,8 @@
 #define SC_UGRV &kp SA(SEMI)         // Ù
 #define  C_ACIR DI_CIR    A          // â
 #define SC_ACIR DI_CIR LS(A)         // Â
-#define  C_OCIR DI_CIR    C          // ô 
-#define SC_OCIR DI_CIR LS(C)         // Ô
+#define  C_OCIR DI_CIR    E          // ô 
+#define SC_OCIR DI_CIR LS(E)         // Ô
 #define  C_UCIR DI_CIR    SEMI       // û
 #define SC_UCIR DI_CIR LS(SEMI)      // Û 
 #define  C_ADIA DI_DIA    A          // ä
