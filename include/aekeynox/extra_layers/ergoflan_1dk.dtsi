@@ -27,7 +27,7 @@
     one_dead_key {
       display-name = "1dk";
       bindings = <SELENIUM_KEYMAP_BINDINGS(
-        &trans  ,  &trans  &trans  &trans  &trans  &trans   ,  &trans   &trans  &trans  &trans  &trans  ,  &trans ,
+        C_AO    ,  C_ACIR  &trans  C_OCIR  S_LPAR  &trans   ,  &trans   &trans  &trans  &trans  &trans  ,  &trans ,
         &trans  ,  &trans  &trans  &trans  &trans  &trans   ,  &trans   &trans  &trans  &trans  &trans  ,  &trans ,
         &trans  ,  &trans  &trans  &trans  &trans  &trans   ,  &trans   &trans  &trans  &trans  &trans  ,  &trans ,
                                   &trans , &trans , &trans  ,  &trans , &trans, &trans
