@@ -31,7 +31,7 @@
     qu: qu {
         compatible = "zmk,behavior-mod-morph";
         #binding-cells = <0>;
-        bindings = <&kp X>, <&kp SA(X)>;
+        bindings = <&kp X>, <&kp RS(RA(X))>;
         mods = <(MOD_RSFT)>;
     };   
     
