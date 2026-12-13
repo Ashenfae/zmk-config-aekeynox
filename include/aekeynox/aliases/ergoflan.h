@@ -1,5 +1,4 @@
 #include <dt-bindings/zmk/keys.h>
-#include "dead_keys.h"
 #define USE_ALPHA_ON_OUTER_KEYS
 
 /**
@@ -28,12 +27,12 @@
  
 #define C_UGRV  &kp RA(SEMI)         // ù
 #define SC_UGRV &kp SA(SEMI)         // Ù
-#define  C_ACIR &digraph C A         // â
-#define SC_ACIR &digraph C LS(A)     // Â
-#define  C_OCIR &digraph C C         // ô 
-#define SC_OCIR &digraph C LS(C)     // Ô
-#define  C_UCIR &digraph C SEMI      // û
-#define SC_UCIR &digraph C LS(SEMI)  // Û 
+#define  C_ACIR DI_CIR    A          // â
+#define SC_ACIR DI_CIR LS(A)         // Â
+#define  C_OCIR DI_CIR    C          // ô 
+#define SC_OCIR DI_CIR LS(C)         // Ô
+#define  C_UCIR DI_CIR    SEMI       // û
+#define SC_UCIR DI_CIR LS(SEMI)      // Û 
 #define  C_ADIA DI_DIA    A          // ä
 #define SC_ADIA DI_DIA LS(A)         // Ä
 #define  C_IDIA DI_DIA    L          // ï 
@@ -54,6 +53,9 @@
 #define SC_ETH  &digraph RA(S) LS(I) // Ð
 #define  C_THRN &digraph RA(S)    K  // þ
 #define SC_THRN &digraph RA(S) LS(K) // Þ
+
+#include "dead_keys.h"
+
 
 /**
  * Arsenik Symbols:
