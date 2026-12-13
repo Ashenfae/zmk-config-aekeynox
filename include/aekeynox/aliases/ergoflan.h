@@ -120,6 +120,6 @@
 #define CAPS_WORD_SHIFT_LIST \
     BSLH  Q  W  E  R  T    Y  U  I         P     LBKT    \
     NUBS  A  S  D  F  G    H  J  K      L  SEMI  SQT     \
-          Z  X     V  B       M  COMMA     FSLH  RA(NUBS)
+    RBKT  Z        V  B       M  COMMA     FSLH  RA(NUBS)
 
-#define CAPS_WORD_CONTINUE_LIST O C RBKT SA(RBKT) LS(C) DOT DEAD_CIRCUMFLEX DEAD_DIAERESIS DEAD_TILDE 
+#define CAPS_WORD_CONTINUE_LIST O C X SA(X) LS(C) DOT DEAD_CIRCUMFLEX DEAD_DIAERESIS DEAD_TILDE 
