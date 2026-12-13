@@ -1,5 +1,6 @@
 #include <dt-bindings/zmk/keys.h>
 #include "dead_keys.h"
+#define USE_ALPHA_ON_OUTER_KEYS
 
 /**
  * Action Combos
