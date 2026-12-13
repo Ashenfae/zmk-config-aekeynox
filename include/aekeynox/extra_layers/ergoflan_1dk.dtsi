@@ -37,7 +37,7 @@
     one_dead_key_shift {
       display-name = "1dkShift";
       bindings = <SELENIUM_KEYMAP_BINDINGS(
-        &trans  ,  &trans  &trans  &trans  &trans  &trans   ,  &trans   &trans  &trans  &trans  &trans  ,  &trans ,
+        SC_AO   ,  SC_ACIR &trans  SC_OCIR S_LPAR  &trans   ,  &trans   &trans  &trans  &trans  &trans  ,  &trans ,
         &trans  ,  &trans  &trans  &trans  &trans  &trans   ,  &trans   &trans  &trans  &trans  &trans  ,  &trans ,
         &trans  ,  &trans  &trans  &trans  &trans  &trans   ,  &trans   &trans  &trans  &trans  &trans  ,  &trans ,
                                   &trans , &trans , &trans  ,  &trans , &trans, &trans
