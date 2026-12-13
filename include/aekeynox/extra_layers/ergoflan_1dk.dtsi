@@ -18,6 +18,7 @@
     THREE_LEVEL_KEY(qu, &kp X, &kp LS(X), &kp SA(X)) // qu Qu QU
     TWO_LEVEL_KEY(hyphen, S_HYPHEN, S_MDOT) // ‐ ‧
     THREE_LEVEL_KEY(odk, &EZ_SL(ODK_LAYER), S_EXCL, &EZ_SL(ODK_SHIFT_LAYER)) // , ! (1dk)
+    
     comma: comma {
     compatible = "zmk,behavior-macro-one-param";
     #binding-cells = <1>;
@@ -64,30 +65,4 @@
       )>;
     };
   };  
-};  };
-  
-  // Extra layers defined specifically for this keymap, appended to the base keymap.
-  keymap {
-    compatible = "zmk,keymap";
-
-    one_dead_key {
-      display-name = "1dk";
-      bindings = <SELENIUM_KEYMAP_BINDINGS(
-        C_AO    ,  C_ACIR  &trans    C_OCIR  S_LPAR  &trans   ,  &trans   S_RPAR  C_ETH        C_ICIR  C_UCIR  ,  &trans ,
-        C_ASH   ,  C_AE    C_SZ      C_OE    C_NTLD  &trans   ,  &trans   S_UNDER C_THRN       C_IDIA  C_UGRV  ,  &trans ,
-        &trans  ,  &trans  &kp RBKT  C_NBHYP C_LQT   &trans   ,  C_ELLIP  C_RQT  &kp RA(NUBS)  &trans  &trans  ,  &trans ,
-                                    &trans , &trans , &trans  ,  &trans , &trans, &trans
-      )>;
-    };
-    
-    one_dead_key_shift {
-      display-name = "1dkShift";
-      bindings = <SELENIUM_KEYMAP_BINDINGS(
-        &trans  ,  &trans  &trans  &trans  &trans  &trans   ,  &trans   &trans  &trans  &trans  &trans  ,  &trans ,
-        &trans  ,  &trans  &trans  &trans  &trans  &trans   ,  &trans   &trans  &trans  &trans  &trans  ,  &trans ,
-        &trans  ,  &trans  &trans  &trans  &trans  &trans   ,  &trans   &trans  &trans  &trans  &trans  ,  &trans ,
-                                  &trans , &trans , &trans  ,  &trans , &trans, &trans
-      )>;
-    };
-  };  
-};
+};  
