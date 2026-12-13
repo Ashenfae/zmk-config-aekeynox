@@ -53,7 +53,7 @@
 #define  C_ETH  &digraph RA(S)    I  // ð
 #define SC_ETH  &digraph RA(S) LS(I) // Ð
 #define  C_THRN &digraph RA(S)    K  // þ
-#define SC_THRP &digraph RA(S) LS(K) // Þ
+#define SC_THRN &digraph RA(S) LS(K) // Þ
 
 /**
  * Arsenik Symbols:
