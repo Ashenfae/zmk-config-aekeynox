@@ -1,6 +1,8 @@
 #define ODK_LAYER        EXTRA_LAYERS_START_INDEX
 #define ODK_SHIFT_LAYER (EXTRA_LAYERS_START_INDEX + 1)
 
+#define SA(key) LS(RA(key)
+
 // Override the standard base layer to replace SQT with a positional dead key.
 &base_layer {
   bindings = <SELENIUM_KEYMAP_BINDINGS(
@@ -16,3 +18,4 @@
     THREE_LEVEL_KEY(qu, &kp X, &kp LS(X), &kp SA(X)) // qu Qu QU
     TWO_LEVEL_KEY(hyphen, S_HYPHEN, S_MDOT) // ‐ ‧
   };
+};
