@@ -37,6 +37,12 @@
 #define SC_ADIA DI_DIA LS(A)         // Ä
 #define  C_IDIA DI_DIA    L          // ï 
 #define SC_IDIA DI_DIA LS(L)         // Ï
+#define  C_EDIA DI_DIA    D          // ë
+#define SC_EDIA DI_DIA LS(D)         // Ë
+#define  C_UDIA DI_DIA    SEMI       // ü
+#define SC_UDIA DI_DIA LS(SEMI)      // Ü
+#define  C_ODIA DI_DIA    E          // ö
+#define SC_ODIA DI_DIA LS(E)         // Ö
 #define  C_ICIR DI_CIR    L          // î
 #define SC_ICIR DI_CIR LS(L)         // Î
 #define  C_OE   &kp RA(E)            // œ

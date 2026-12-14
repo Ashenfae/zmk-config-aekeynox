@@ -58,9 +58,9 @@
     one_dead_key {
       display-name = "1dk";
       bindings = <SELENIUM_KEYMAP_BINDINGS(
-        C_AO    ,  C_ACIR  &trans    C_OCIR  S_LPAR  &trans   ,  &trans   S_RPAR  C_ETH        C_ICIR  C_UCIR  ,  &trans ,
-        C_ASH   ,  C_AE    C_SZ      C_OE    C_NTLD  &trans   ,  &trans   S_UNDER C_THRN       C_IDIA  C_UGRV  ,  &trans ,
-        &trans  ,  &trans  &kp RBKT  C_NBHYP C_LQT   &trans   ,  C_ELLIP  C_RQT  &kp RA(NUBS)  S_COMMA &trans  ,  &trans ,
+        C_AO    ,  C_ACIR  C_OE      C_OCIR  C_ODIA  &kp C    ,  &trans   &trans  C_ETH        C_ICIR  C_UCIR  ,  &trans ,
+        C_ASH   ,  C_AE    C_SZ      C_EDIA  C_NTLD  &trans   ,  &trans   &trans  C_THRN       C_IDIA  C_UGRV  ,  &trans ,
+        &trans  ,  &trans  &kp RBKT  C_NBHYP &trans  &trans   ,  C_ELLIP  &trans  &kp RA(NUBS) S_COMMA C_UDIA  ,  &trans ,
                &EZ_SL(ODK_SHIFT_LAYER) , &trans , &comma TAB  ,  &comma ENTER , &comma SPACE, S_COMMA
       )>;
     };
@@ -68,9 +68,9 @@
     one_dead_key_shift {
       display-name = "1dkShift";
       bindings = <SELENIUM_KEYMAP_BINDINGS(
-        SC_AO   ,  SC_ACIR &trans    SC_OCIR S_LPAR  &trans   ,  &trans   S_RPAR  SC_ETH       SC_ICIR SC_UCIR ,  &trans ,
-        C_ASH   ,  SC_AE   SC_SZ     SC_OE   SC_NTLD &trans   ,  &trans   S_UNDER SC_THRN      SC_IDIA SC_UGRV ,  &trans ,
-        &trans  ,  &trans  &kp LS(RBKT)  C_NBHYP C_LQT   &trans   ,  C_ELLIP  C_RQT   &kp SA(NUBS) S_EXCL  &trans  ,  &trans ,
+        SC_AO   ,  SC_ACIR SC_OE        SC_OCIR  SC_ODIA &trans   ,  &trans   &trans  SC_ETH       SC_ICIR SC_UCIR ,  &trans ,
+        C_ASH   ,  SC_AE   SC_SZ        SC_EDIA  SC_NTLD &trans   ,  &trans   &trans  SC_THRN      SC_IDIA SC_UGRV ,  &trans ,
+        &trans  ,  &trans  &kp LS(RBKT) C_NBHYP  &trans  &trans   ,  C_ELLIP  &trans  &kp SA(NUBS) S_EXCL  SC_UDIA ,  &trans ,
                                  &trans , &trans , &excl TAB  ,  &excl ENTER , &excl SPACE , S_EXCL
       )>;
     };
